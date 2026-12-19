@@ -1,0 +1,21 @@
+{
+ "id": "/",
+ "name": "Royal Car Wash & Detailing Studio · Bhilai",
+ "short_name": "Royal Wash",
+ "description": "Book and track premium car and bike detailing in Katulbod, Bhilai.",
+ "lang": "en-IN",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#0c0c0c",
+ "theme_color": "#0c0c0c",
+ "icons": [
+  {"src":"/assets/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+  {"src":"/assets/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+  {"src":"/assets/icon-maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+ ],
+ "shortcuts": [
+  {"name":"Book a detail","url":"/#booking"},
+  {"name":"Track a booking","url":"/#track"}
+ ]
+}
